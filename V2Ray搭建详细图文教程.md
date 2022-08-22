@@ -741,7 +741,7 @@ OK，按回车继续</p>
 <p>暂停一下，我想，看这篇的孩子多数都是萌新，由于 V2Ray 已经安装完成了，所以此时你应该尝试使用 V2Ray 来连接上真正的互联网了。</p>
 <blockquote>
 <p>Windows<br />
-<a href="https://github.com/233boy/v2ray/wiki/V2RayN%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2RayN使用教程</a></p>
+<a href="https://github.com/Pand09/v2ray/wiki/V2RayN%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2RayN使用教程</a></p>
 </blockquote>
 <h2 id="v2ray-管理面板">V2Ray 管理面板</h2>
 <p>现在可以尝试一下输入 <code>v2ray</code> 回车，即可管理 V2Ray</p>
@@ -818,7 +818,7 @@ ISP 常作怪，用 动态端口<br />
 小鸡速度不好，用 mKCP<br />
 处子之身，用 WS + TLS</p>
 <h2 id="v2ray-脚本说明">V2Ray 脚本说明</h2>
-<p><a href="https://github.com/233boy/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC" rel="nofollow" target="_blank">V2Ray 一键安装脚本</a></p>
+<p><a href="https://github.com/Pand09/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC" rel="nofollow" target="_blank">V2Ray 一键安装脚本</a></p>
 <h2 id="反馈问题">反馈问题</h2>
 <p>请先查阅：<a href="https://233v2.com/post/10/">V2Ray 一键安装脚本疑问集合</a><br />
 Telegram 群组：<a href="https://t.me/blog233" rel="nofollow" target="_blank">
