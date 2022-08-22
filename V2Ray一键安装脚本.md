@@ -12,7 +12,7 @@
 
 
 <blockquote>
-<p>如果你是毫无经验的小白，搭建 V2Ray 请看此教程：<a href="https://github.com/233boy/v2ray/wiki/V2Ray%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2Ray搭建详细图文教程</a></p>
+<p>如果你是毫无经验的小白，搭建 V2Ray 请看此教程：<a href="https://github.com/Pand09/v2ray/wiki/V2Ray%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2Ray搭建详细图文教程</a></p>
 </blockquote>
 
 
